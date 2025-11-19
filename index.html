@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nail Designer - Escola de Unhas Profissionais</title>
+<meta name="description" content="Curso Nail Designer do básico ao avançado: cutilagem, esmaltação, alongamentos, fibra de vidro, +130 aulas, 25 certificados, bônus e garantia de 7 dias." />
+<link rel="preconnect" href="https://scripts.converteai.net" />
+<style>
+  :root{
+    --bg:#141414;
+    --bg2:#101010;
+    --text:#ffffff;
+    --muted:#bdbdbd;
+    --gold:#EBD48D;
+    --gold-strong:#E2AC07;
+    --pink:#F30082;
+    --pink-2:#C5075E;
+    --pink-dk:#AD025E;
+    --accent:#ADC766;
+    --btn-grad-a:#F30082;
+    --btn-grad-b:#C5075E;
+    --cta-grad-a:#6E1792;
+    --cta-grad-b:#0AA73A;
+    --shadow:rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.45;width:100%;overflow-x:hidden}
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  .container{width:100%;max-width:1200px;margin:0 auto;padding:0 16px}
+  .btn{display:inline-block;background:linear-gradient(133deg,var(--btn-grad-a),var(--btn-grad-b));color:#fff;border:none;border-radius:14px;padding:18px 22px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;text-align:center;box-shadow:0 8px 20px var(--shadow);transition:.2s transform}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wide{width:100%}
+  .btn-cta{background:linear-gradient(133deg,var(--cta-grad-a),var(--cta-grad-b));border-radius:19px;padding:22px}
+  .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#222;color:#eee;font-size:12px}
+  .gold{color:var(--gold)}
+  .degrade{background-image:linear-gradient(45deg,var(--gold),var(--gold-strong));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+  .muted{color:#ddd}
+  .section{padding:56px 0}
+  .section.dark{background:var(--bg2)}
+  .section.white{background:#fff;color:#222}
+  .h1{font-size:34px;font-weight:700;margin:0 0 10px}
+  .h2{font-size:28px;font-weight:700;margin:0 0 12px}
+  .h3{font-size:22px;font-weight:600;margin:0 0 8px}
+  p{margin:0 0 14px}
+  .center{text-align:center}
+  .grid{display:grid;gap:16px}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-4{grid-template-columns:repeat(4,1fr)}
+  .card{background:#ffffff0d;border:1px solid #ffffff22;border-radius:14px;padding:18px}
+  .card.white{background:#fff;border-color:#eee}
+  .shadow{box-shadow:0 10px 24px var(--shadow)}
+  header.hero{position:relative;display:flex;align-items:center;min-height:640px;background:#131212 url('https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/08/Copia-de-Copia-de-Copia-de-Design-sem-nome.jpg') center top/cover no-repeat}
+  header .hero-inner{display:grid;gap:24px}
+  .logo{width:120px}
+  .hero-flex{display:grid;gap:24px}
+  .hero-cols{display:grid;gap:24px;grid-template-columns:1.1fr .9fr}
+  .hero p.small{font-size:14px;font-weight:300;color:#fff}
+  .cta-wrap{display:grid;gap:14px}
+  .secure{max-width:260px;margin-inline:auto}
+  /* Icon features row */
+  .features-row{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+  .icon-box{position:relative;padding:28px 20px;border-radius:15px}
+  .icon-box:before{content:"";position:absolute;inset:0;padding:1px;border-radius:15px;background:linear-gradient(to bottom,#fff,#ffffff00);-webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+  .icon-box h4{color:#BBD177;margin:12px 0 6px;font-size:18px}
+  .icon-box p{color:#fff;margin:0}
+  /* Techniques grid */
+  .tech-grid{display:grid;gap:10px}
+  .tech-row{display:grid;gap:10px;grid-template-columns:repeat(4,1fr)}
+  .tech-item{border:3px solid #E01C703B;border-radius:7px;background:#fff}
+  .tech-item h5{margin:6px 10px 12px;color:#0E020C;font-size:14px;text-transform:uppercase}
+  .tech-item .img{aspect-ratio:1/1;display:block}
+  /* Bonuses */
+  .bonus{display:grid;gap:18px;grid-template-columns:1fr 1.3fr;background:linear-gradient(193deg,#AD1961,#8A1E5D);border-radius:10px;box-shadow:0 20px 18px rgba(0,0,0,.5);padding:16px;color:#fff}
+  .stars{color:#f4c86f;font-size:18px;letter-spacing:2px}
+  /* Carousel simple (auto-scroll) */
+  .strip{overflow:auto;white-space:nowrap;scrollbar-width:none}
+  .strip::-webkit-scrollbar{display:none}
+  .strip img{display:inline-block;width:280px;max-width:80vw;margin:0 8px;border-radius:8px}
+  /* Offer box */
+  .offer{background:var(--pink-dk);border-radius:35px;padding:18px 16px;box-shadow:0 0 10px #ffffff22}
+  .countdown{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
+  .cd-box{background:#D25B4C;color:#fff;border-radius:15px;padding:14px 18px;min-width:82px;text-align:center}
+  .cd-num{font-weight:700;font-size:28px;display:block}
+  .cd-lbl{font-size:12px;opacity:.9}
+  .ah1{font-size:22px;font-weight:700;color:#D9DD4E;text-transform:uppercase;margin:0 0 8px;text-align:center}
+  .ah2{font-size:22px;text-transform:uppercase;text-align:center}
+  .price-line{font-size:30px;font-weight:600;text-align:center;margin:8px 0}
+  .price-big{font-size:44px;font-weight:800;color:#FFD1CB;text-align:center;margin:8px 0}
+  /* Guarantee */
+  .guarantee{display:grid;gap:20px;grid-template-columns:1fr 1fr;align-items:center}
+  /* FAQ */
+  details{background:#f7f5f9;border:1px solid #eee;border-radius:10px;padding:14px}
+  summary{cursor:pointer;font-weight:700;color:#3C1558}
+  /* Footer */
+  footer{background:#1B1B1B;color:#fff;padding:24px 0}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid #272727;padding-top:16px}
+  .foot .logo{width:160px}
+  .foot small{text-transform:uppercase;letter-spacing:.02em}
+  /* Responsive */
+  @media (max-width: 980px){
+    .hero-cols{grid-template-columns:1fr}
+    .features-row{grid-template-columns:1fr}
+    .tech-row{grid-template-columns:repeat(2,1fr)}
+    .bonus{grid-template-columns:1fr}
+    .guarantee{grid-template-columns:1fr}
+    .offer{border-radius:24px}
+  }
+  /* Scrollbar brand */
+  body::-webkit-scrollbar{width:6px}
+  body::-webkit-scrollbar-track{background:#141414}
+  body::-webkit-scrollbar-thumb{background-color:#FEE5AC;border-radius:5px}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero" id="topo" role="banner" aria-label="Hero: Nail Designer">
+  <div class="container hero-inner">
+    <img class="logo" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/01/Black-And-White-Minimalist-Typography-Personal-Logo.png" alt="Nail Designer - Escola de Unhas Profissionais" />
+    <div class="hero-flex">
+      <h1 class="h1">Seja Especialista em Cutilagem, Esmaltação, Alongamento Avançado, Fibra de Vidro – <span class="gold">Perfeito para Iniciantes e Profissionais!</span></h1>
+      <p class="small">Se torne uma profissional em <u class="gold">Nail Designer Expert em Alongamento de Unhas</u> da sua região, desejada, valorizada, de agenda lotada, e que ganha de <u class="gold">5 a 7 salários por mês</u> somente com atendimento ao cliente.</p>
+
+      <div class="hero-cols">
+        <div class="card" aria-label="Player do vídeo">
+          <!-- Video ConverteAI (HERÓI) -->
+          <script type="text/javascript">
+            var s=document.createElement("script");
+            s.src="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/sdk.js";
+            s.async=true;document.head.appendChild(s);
+          </script>
+          <div id="ifr_68802bff9bac91ff0a31ef75_wrapper" style="margin:0 auto;width:100%;">
+            <div style="padding:56.25% 0 0 0;position:relative;" id="ifr_68802bff9bac91ff0a31ef75_aspect">
+              <iframe frameborder="0" allowfullscreen src="about:blank" id="ifr_68802bff9bac91ff0a31ef75" style="position:absolute;top:0;left:0;width:100%;height:100%;" referrerpolicy="origin" title="Apresentação" onload="this.onload=null; this.src='https://scripts.converteai.net/450e08d4-eaa1-4c84-ab4c-34d77b117dc8/players/68802bff9bac91ff0a31ef75/v4/embed.html'+(location.search||'?')+'&vl='+encodeURIComponent(location.href)"></iframe>
+            </div>
+          </div>
+        </div>
+        <div class="cta-wrap">
+          <a class="btn" href="#nail0102" aria-label="Quero ser uma Nail Designer de alto nível">Quero ser UMA Nail Designer DE alto nível!</a>
+          <img class="secure" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/04/compra-segura-1.png" alt="Compra segura" />
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- 3 FEATURES -->
+<section class="section dark">
+  <div class="container">
+    <h2 class="h2 center">Veja <b>tudo</b> o <b>que</b> <b>você</b> <b>vai</b> <b>receber</b>:</h2>
+    <div class="features-row" style="margin-top:22px">
+      <div class="icon-box center card shadow">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/03/bride.svg" alt="" width="48" height="48" style="margin:0 auto">
+        <h4>BÁSICO AO AVANÇADO</h4>
+        <p>Passo a passo simples e didático, para iniciantes e profissionais.</p>
+      </div>
+      <div class="icon-box center card shadow">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/03/video-player.svg" alt="" width="48" height="48" style="margin:0 auto">
+        <h4>+130 AULAS DIDÁTICAS</h4>
+        <p>Aulas objetivas para aprender e aplicar o conteúdo.</p>
+      </div>
+      <div class="icon-box center card shadow">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/03/medalha.svg" alt="" width="48" height="48" style="margin:0 auto">
+        <h4>25 CERTIFICADOS INCLUSOS</h4>
+        <p>Receba 25 certificados profissionais ao concluir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Caminho e prova -->
+<section class="section" style="background:#1c141cAD url('https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/Copia-de-Copia-de-Copia-de-Design-sem-nome-1.jpg') center top no-repeat;background-size:cover">
+  <div class="container">
+    <div class="grid grid-2" style="align-items:center;gap:24px">
+      <div>
+        <h2 class="h1">O caminho do <span class="degrade"><b>ZERO aos 7 SALÁRIOS</b></span> por mês sendo uma Expert em Alongamentos.</h2>
+        <p>Desenvolvemos o <u><b>Nail Designer - Escola de Unhas Profissionais</b></u> especialmente para mulheres que desejam dominar o mundo das unhas – do zero ao avançado.</p>
+        <p><b>Mais de 48 mil alunas</b> formadas ao longo de <b>12 anos</b>. Você será a próxima. Vem com a gente! ❤️</p>
+        <div style="margin-top:14px">
+          <a class="btn" href="#nail0102">Quero ser UMA Nail Designer DE alto nível</a>
+        </div>
+      </div>
+      <div class="center">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/02/Design-sem-nome-25-1.png" alt="Materiais e aulas de alongamento" style="max-width:70%;margin:auto">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Técnicas -->
+<section class="section white" id="tecnicas">
+  <div class="container">
+    <h2 class="h2 center" style="color:#D32D67;font-weight:900;font-size:40px">TÉCNICAS QUE VOCÊ APRENDERÁ NO CURSO</h2>
+    <p class="center" style="color:#382C31;margin:-6px 0 22px">Todas as técnicas atualizadas.</p>
+
+    <div class="tech-grid">
+      <!-- row 1 -->
+      <div class="tech-row">
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/1.png" alt="Anatomia das Unhas">
+          <h5>Anatomia das Unhas</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/2.png" alt="Apresentação dos Materiais">
+          <h5>Apresentação dos Materiais</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/3.png" alt="Fibra de Vidro">
+          <h5>Fibra de Vidro</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/4.png" alt="Alongamento Quadrado">
+          <h5>Alongamento Quadrado</h5>
+        </div>
+      </div>
+      <!-- row 2 -->
+      <div class="tech-row">
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/9.png" alt="Alongamento Natural">
+          <h5>Alongamento Natural</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/6.png" alt="Alongamento Redondo">
+          <h5>Alongamento Redondo</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/5.png" alt="Unha Almond">
+          <h5>Unha Almond</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/7.png" alt="Unha Stiletto">
+          <h5>Unha Stiletto</h5>
+        </div>
+      </div>
+      <!-- row 3 -->
+      <div class="tech-row">
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/8.png" alt="Unha Bailarina">
+          <h5>Unha Bailarina</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/10.png" alt="Francesinha Permanente">
+          <h5>Francesinha Permanente</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/11.png" alt="Francesinha Bilateral">
+          <h5>Francesinha Bilateral</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/12.png" alt="Francesinha Reversa">
+          <h5>Francesinha Reversa</h5>
+        </div>
+      </div>
+      <!-- row 4 -->
+      <div class="tech-row">
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/2-1.png" alt="Francesinha Reta">
+          <h5>Francesinha Reta</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/13.png" alt="Esmaltação Artística">
+          <h5>Esmaltação Artística</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/14.png" alt="Decoração Cascata">
+          <h5>Decoração Cascata</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/15.png" alt="Decoração Strass">
+          <h5>Decoração Strass</h5>
+        </div>
+      </div>
+      <!-- row 5 -->
+      <div class="tech-row">
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/1-1.png" alt="Polygel">
+          <h5>Polygel</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/17.png" alt="Unha Encapsulada">
+          <h5>Unha Encapsulada</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/18.png" alt="Spa dos Pés">
+          <h5>Spa dos Pés</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/16.png" alt="Banho de Gel">
+          <h5>Banho de Gel</h5>
+        </div>
+      </div>
+      <!-- row 6 -->
+      <div class="tech-row">
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/20.png" alt="Cutilagem Descomplicada">
+          <h5>Cutilagem Descomplicada</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/21.png" alt="Blindagem da Fibra">
+          <h5>Blindagem da Fibra</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/22.png" alt="Manutenção Natural">
+          <h5>Manutenção Natural</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/23.png" alt="Lixamento Boomerang">
+          <h5>Lixamento Boomerang</h5>
+        </div>
+      </div>
+      <!-- row 7 -->
+      <div class="tech-row">
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/24.png" alt="Manutenção com Reposição">
+          <h5>Manutenção com Reposição</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/25.png" alt="Esfoliação Avançada">
+          <h5>Esfoliação Avançada</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/26.png" alt="Tratamento para Calos">
+          <h5>Tratamento para Calos</h5>
+        </div>
+        <div class="tech-item shadow">
+          <img class="img" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/12/27.png" alt="Dicas de Atendimento">
+          <h5>Dicas de Atendimento</h5>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BÔNUS -->
+<section class="section white" style="background:#fff">
+  <div class="container">
+    <h2 class="h2 center" style="color:#FF347B;font-weight:900;font-size:40px">Calma! Ainda tem mais</h2>
+    <p class="center" style="font-size:20px">Dê uma olhada nos <b>BÔNUS</b> que você vai ter acesso nesse curso completo</p>
+
+    <!-- Bonus 1 -->
+    <article class="bonus" aria-label="Bônus: Curso Extensão de Cílios">
+      <div>
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/08/3-1.png" alt="Extensão de Cílios" />
+      </div>
+      <div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <h3 class="h3">Curso Extensão de Cílios – <span class="gold">Bônus</span></h3>
+        <p>Curso com 17 aulas: fio a fio, volume híbrido, volume brasileiro e lash lifting. Inclui certificado ao concluir.</p>
+      </div>
+    </article>
+
+    <!-- Bonus 2 -->
+    <article class="bonus" aria-label="Bônus: Treinamento de Cutilagem" style="margin-top:20px">
+      <div>
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/04/Seu-Nome-1.png" alt="Treinamento de Cutilagem" />
+      </div>
+      <div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <h3 class="h3">Treinamento de Cutilagem – <span class="gold">Bônus</span></h3>
+        <p>Aprenda uma cutilagem perfeita com um método prático para treinar.</p>
+      </div>
+    </article>
+
+    <!-- Bonus 3 -->
+    <article class="bonus" aria-label="Bônus: Manicure e Pedicure" style="margin-top:20px">
+      <div>
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/08/2-1.png" alt="Manicure e Pedicure" />
+      </div>
+      <div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <h3 class="h3">Manicure e Pedicure – <span class="gold">Bônus</span></h3>
+        <p>Especialização para iniciantes e profissionais: spa dos pés, técnicas de manicure avançada e pedicure. Com certificado.</p>
+      </div>
+    </article>
+
+    <!-- Bonus 4 -->
+    <article class="bonus" aria-label="Bônus: Polygel Iniciante" style="margin-top:20px">
+      <div>
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/08/1-1.png" alt="Polygel Iniciante" />
+      </div>
+      <div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <h3 class="h3">Polygel Iniciante – <span class="gold">Bônus</span></h3>
+        <p>Aula completa de Polygel: aplicação, formato, acabamento. Com certificado.</p>
+      </div>
+    </article>
+
+    <!-- Bonus 5 -->
+    <article class="bonus" aria-label="Bônus: Manicure Masculina" style="margin-top:20px">
+      <div>
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/08/4-1.png" alt="Manicure Masculina" />
+      </div>
+      <div>
+        <div class="stars" aria-hidden="true">★★★★★</div>
+        <h3 class="h3">Manicure Masculina – <span class="gold">Bônus</span></h3>
+        <p>Curso avançado para atender o público masculino com excelência. Com certificado.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 25 Certificados -->
+<section class="section" style="background:#F1F0F0;color:#413030">
+  <div class="container">
+    <h3 class="h2 center">Receba 25 Certificados de Conclusão e Seja uma Profissional Certificada!</h3>
+    <div class="grid grid-2" style="align-items:center;gap:24px;margin-top:10px">
+      <div>
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/08/Design-sem-nome-2-1.png" alt="Certificados do curso" />
+      </div>
+      <div>
+        <p>Ao concluir o curso, você recebe <b>25 certificados</b> que comprovam seu empenho e evolução.</p>
+        <p>Cada certificado reconhece seu talento e conquista em cada módulo da jornada.</p>
+      </div>
+    </div>
+    <div class="center" style="margin-top:16px">
+      <a class="btn" href="#nail0102">Quero ser UMA Nail Designer DE alto nível</a>
+      <img class="secure" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/01/Compra.png" alt="Compra segura" style="display:block;margin:12px auto 0;max-width:220px" />
+    </div>
+
+    <div class="section" style="padding-top:24px">
+      <h3 class="h2 center" style="color:#2f1030">Veja os Depoimentos de Mulheres Reais</h3>
+      <!-- Carrossel simples (scroll horizontal) -->
+      <div class="strip" aria-label="Carrossel de depoimentos">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/1.png" alt="Depoimento 1">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/2.png" alt="Depoimento 2">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/3.png" alt="Depoimento 3">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/4.png" alt="Depoimento 4">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/5.png" alt="Depoimento 5">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/6.png" alt="Depoimento 6">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/7.png" alt="Depoimento 7">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/8.png" alt="Depoimento 8">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/9.png" alt="Depoimento 9">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/1-1.png" alt="Antes e depois 1">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/2-1.png" alt="Antes e depois 2">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/07/3-1.png" alt="Antes e depois 3">
+      </div>
+
+      <!-- 2 vídeos depoimentos -->
+      <div class="grid grid-2" style="gap:16px;margin-top:18px">
+        <div class="card shadow">
+          <script type="text/javascript">
+            var s2=document.createElement("script");
+            s2.src="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/sdk.js";
+            s2.async=true;document.head.appendChild(s2);
+          </script>
+          <div id="ifr_688b773eaaaa44c1ed2ea519_wrapper" style="margin:0 auto;width:100%;">
+            <div style="padding:56.25% 0 0 0;position:relative;" id="ifr_688b773eaaaa44c1ed2ea519_aspect">
+              <iframe frameborder="0" allowfullscreen src="about:blank" id="ifr_688b773eaaaa44c1ed2ea519" style="position:absolute;top:0;left:0;width:100%;height:100%;" referrerpolicy="origin" title="Depoimento 1" onload="this.onload=null; this.src='https://scripts.converteai.net/450e08d4-eaa1-4c84-ab4c-34d77b117dc8/players/688b773eaaaa44c1ed2ea519/v4/embed.html'+(location.search||'?')+'&vl='+encodeURIComponent(location.href)"></iframe>
+            </div>
+          </div>
+        </div>
+        <div class="card shadow">
+          <script type="text/javascript">
+            var s3=document.createElement("script");
+            s3.src="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/sdk.js";
+            s3.async=true;document.head.appendChild(s3);
+          </script>
+          <div id="ifr_688b77518d9ea41a82c5294c_wrapper" style="margin:0 auto;width:100%;">
+            <div style="padding:56.25% 0 0 0;position:relative;" id="ifr_688b77518d9ea41a82c5294c_aspect">
+              <iframe frameborder="0" allowfullscreen src="about:blank" id="ifr_688b77518d9ea41a82c5294c" style="position:absolute;top:0;left:0;width:100%;height:100%;" referrerpolicy="origin" title="Depoimento 2" onload="this.onload=null; this.src='https://scripts.converteai.net/450e08d4-eaa1-4c84-ab4c-34d77b117dc8/players/688b77518d9ea41a82c5294c/v4/embed.html'+(location.search||'?')+'&vl='+encodeURIComponent(location.href)"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2 vídeos extras -->
+      <div class="grid grid-2" style="gap:16px;margin-top:16px">
+        <div class="card shadow">
+          <script type="text/javascript">
+            var s4=document.createElement("script");
+            s4.src="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/sdk.js";
+            s4.async=true;document.head.appendChild(s4);
+          </script>
+          <div id="ifr_688b778a9b44a062a3aa2f37_wrapper" style="margin:0 auto;width:100%;">
+            <div style="padding:56.25% 0 0 0;position:relative;" id="ifr_688b778a9b44a062a3aa2f37_aspect">
+              <iframe frameborder="0" allowfullscreen src="about:blank" id="ifr_688b778a9b44a062a3aa2f37" style="position:absolute;top:0;left:0;width:100%;height:100%;" referrerpolicy="origin" title="Depoimento 3" onload="this.onload=null; this.src='https://scripts.converteai.net/450e08d4-eaa1-4c84-ab4c-34d77b117dc8/players/688b778a9b44a062a3aa2f37/v4/embed.html'+(location.search||'?')+'&vl='+encodeURIComponent(location.href)"></iframe>
+            </div>
+          </div>
+        </div>
+        <div class="card shadow">
+          <script type="text/javascript">
+            var s5=document.createElement("script");
+            s5.src="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/sdk.js";
+            s5.async=true;document.head.appendChild(s5);
+          </script>
+          <div id="ifr_688ba34c8d9ea41a82c55ab4_wrapper" style="margin:0 auto;width:100%;">
+            <div style="padding:56.25% 0 0 0;position:relative;" id="ifr_688ba34c8d9ea41a82c55ab4_aspect">
+              <iframe frameborder="0" allowfullscreen src="about:blank" id="ifr_688ba34c8d9ea41a82c55ab4" style="position:absolute;top:0;left:0;width:100%;height:100%;" referrerpolicy="origin" title="Depoimento 4" onload="this.onload=null; this.src='https://scripts.converteai.net/450e08d4-eaa1-4c84-ab4c-34d77b117dc8/players/688ba34c8d9ea41a82c55ab4/v4/embed.html'+(location.search||'?')+'&vl='+encodeURIComponent(location.href)"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="section" id="nail0102" style="background:url('https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/08/Copia-de-Copia-de-Copia-de-Design-sem-nome-1.jpg') bottom center/cover no-repeat;">
+  <div class="container">
+    <div class="offer">
+      <h3 class="ah1">Mas quanto eu vou precisar investir para ter acesso a todo esse conteúdo?</h3>
+      <p class="center badge" aria-live="polite">⚠️ Você não verá essa oferta novamente</p>
+      <h4 class="ah2">Aproveite, pois é somente para as <span class="degrade"><b>10 primeiras</b></span></h4>
+
+      <!-- Countdown Evergreen 24 minutos -->
+      <div class="countdown" role="timer" aria-live="polite" style="margin:10px 0 8px">
+        <div class="cd-box"><span class="cd-num" id="cd-min">24</span><span class="cd-lbl">Minutos</span></div>
+        <div class="cd-box"><span class="cd-num" id="cd-sec">00</span><span class="cd-lbl">Segundos</span></div>
+      </div>
+
+      <p class="center muted" style="margin-top:2px">Promoção limitada de <s>R$ 179,90</s> por</p>
+      <p class="price-line">Apenas <span class="degrade">12X de R$ 8,16</span></p>
+      <p class="price-big">ou R$ 78,90 à vista</p>
+
+      <div class="center" style="margin-top:14px">
+        <a class="btn btn-cta" href="https://pay.kiwify.com.br/ZUDslkr?afid=16Xn0oOZ" aria-label="Quero garantir minha vaga">QUERO GARANTIR Minha vaga!</a>
+      </div>
+
+      <div class="center">
+        <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/01/compra-segura.png" alt="Compra 100% segura" style="width:240px;margin:12px auto 6px" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="section white">
+  <div class="container guarantee">
+    <div>
+      <img src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2024/01/7-dias-1.png" alt="Garantia de 7 dias" style="max-width:340px">
+    </div>
+    <div>
+      <h3 class="h2" style="color:#3d2939">Experimente por <span style="color:purple">7 dias 100% grátis!</span></h3>
+      <p>Se não gostar do conteúdo, devolvemos cada centavo. Solicite reembolso em até 7 dias após a compra.</p>
+      <p>Dúvidas e suporte: <b>suportecliente@monevo.com.br</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section white" style="background:#fff">
+  <div class="container" style="max-width:900px">
+    <h3 class="h2 center" style="color:#361A58C7;font-size:44px">FAQ</h3>
+    <p class="center" style="color:#333;margin-top:-8px">Perguntas frequentes</p>
+
+    <div class="grid" style="margin-top:22px;gap:14px">
+      <details>
+        <summary>E se por algum motivo eu não gostar do curso?</summary>
+        <p>Nós confiamos tanto no conteúdo que garantimos 7 dias de garantia incondicional.</p>
+      </details>
+      <details>
+        <summary>Preciso ter os materiais antes de iniciar?</summary>
+        <p>Não. Começamos com teoria, depois materiais e onde comprar. Você pode iniciar sem os itens e ir adquirindo conforme as aulas.</p>
+      </details>
+      <details>
+        <summary>O curso terá certificado?</summary>
+        <p>Sim. Ao completar, você terá acesso a <b>25 certificados</b>.</p>
+      </details>
+      <details>
+        <summary>Tenho que pagar todo mês?</summary>
+        <p>Pagamento único. O acesso é seu para sempre.</p>
+      </details>
+      <details>
+        <summary>Terei suporte após a compra?</summary>
+        <p>Sim. Área de membros com WhatsApp de suporte e e-mail: suportecliente@monevo.com.br.</p>
+      </details>
+      <details>
+        <summary>O curso tem atualização? Eu pago por isso?</summary>
+        <p>Atualizações frequentes e sem custos adicionais. Acesso vitalício às novas aulas, bônus e materiais.</p>
+      </details>
+      <details>
+        <summary>Como acessar após a compra?</summary>
+        <p>Após o pagamento, você recebe senha e instruções no seu e-mail automaticamente.</p>
+      </details>
+      <details>
+        <summary>Como solicito os certificados?</summary>
+        <p>Ao concluir 60% do curso, surge a opção para solicitar. Nossa equipe personaliza e envia no WhatsApp.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="center" style="padding:12px 0 10px;border-bottom:1px solid #272727">
+      <img class="logo" src="https://naildesignerescoladeunhasprofissionais.com/wp-content/uploads/2025/01/Black-And-White-Minimalist-Typography-Personal-Logo.png" alt="Logo Nail Designer" style="margin:0 auto -10px" />
+    </div>
+    <div class="foot">
+      <small>© Copyright 2025. Todos os direitos reservados.</small>
+      <small>Desenvolvido por: MONEVO</small>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Evergreen countdown: 24:00 min
+  (function(){
+    const MIN_START = 24;
+    const KEY = 'nd_cd_start';
+    const saved = localStorage.getItem(KEY);
+    let start = saved ? parseInt(saved,10) : Date.now();
+    if(!saved){ localStorage.setItem(KEY, String(start)); }
+    const total = MIN_START * 60 * 1000;
+    const minEl = document.getElementById('cd-min');
+    const secEl = document.getElementById('cd-sec');
+
+    function tick(){
+      const elapsed = Date.now() - start;
+      let left = Math.max(0, total - elapsed);
+      const mins = Math.floor(left/60000);
+      const secs = Math.floor((left%60000)/1000);
+      if(minEl) minEl.textContent = String(mins).padStart(2,'0');
+      if(secEl) secEl.textContent = String(secs).padStart(2,'0');
+      if(left<=0){
+        // Reinicia para manter evergreen (ou substitua por lógica de expiração real)
+        start = Date.now();
+        localStorage.setItem(KEY, String(start));
+      }
+    }
+    tick();
+    setInterval(tick, 250);
+  })();
+</script>
+</body>
+</html>
